@@ -6,4 +6,6 @@
         * `NavBar`
         * `MainPage`
         * `Footer`
- 
+## NavBar
++ `NavBar`
+    - Components:
