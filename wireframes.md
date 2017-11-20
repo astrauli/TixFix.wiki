@@ -1,7 +1,7 @@
 # Wireframes
 ## Session Form
 ![](https://github.com/Strauaar/TixFix/blob/master/mockups/Sign-in-modal.png)
-## Main Page
+## Main Page(`EventsList` + `SessionContainer` + `Categories`)
 ![](https://github.com/Strauaar/TixFix/blob/master/mockups/front-page-top.png)
-## Main Page(cont.)
+## Main Page(`RecentlyViewedListContainer` + `DifferentLocationContainer` + `Footer`)
 ![](https://github.com/Strauaar/TixFix/blob/master/mockups/front-page-bottom.png)
