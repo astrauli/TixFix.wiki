@@ -5,3 +5,5 @@
 ![](https://github.com/Strauaar/TixFix/blob/master/mockups/front-page-top.png)
 ## Main Page(`RecentlyViewedListContainer` + `DifferentLocationContainer` + `Footer`)
 ![](https://github.com/Strauaar/TixFix/blob/master/mockups/front-page-bottom.png)
+## Event details
+![](https://github.com/Strauaar/TixFix/blob/master/mockups/Event-detail.png)
