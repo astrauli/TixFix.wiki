@@ -1,3 +1,3 @@
 # Wireframes
 ## Session Form
-![](/Desktop/sign-in-modal.png)
+![](https://github.com/Strauaar/TixFix/blob/master/mockups/Sign-in-modal.png)
