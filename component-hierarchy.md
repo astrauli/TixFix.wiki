@@ -12,6 +12,10 @@
         * `SessionsContainer`
             * State: `session`
 ## Main Page
+### Session
++ `SessionFormContainer` + `SessionForm`
+    - Route: `/#/login` and `/#/signup`
+    - State: `errors`, `ui`
 ### Events
 + `EventCardList` + `EventCardListContainer`
     - Route: `/`
@@ -21,7 +25,7 @@
             * State: `event[:id]`, `ui`, `currentUser: {likes: [:ids] }`
 ### Event Details
 + `EventDetail`
-    - Route: `/event/:id`
+    - Route: `/#/event/:id`
     * State: `event[:id], `ui`, `currentUser`
 ### RecentlyViewedListContainer
 + Route: `/`
@@ -32,7 +36,7 @@
 + Route: `/`
 + Components:
     - `LondonCardItem`, `NewYorkCardItem`, `LosAngelesCardItem`, `SanFranciscoCardItem`
-        * Route: `/location/:city`
+        * Route: `/#/location/:city`
         * State: `events`
 ## Footer
 + Route: `/`
