@@ -4,6 +4,7 @@
 ### 3.Hosting on Heroku
 ### 4.Events
 *    Users can view events
+*    Users can search for eventts
 ### 5.Registration/Tickets
 *    Users can register for an event
 *    Users can sell tickets
