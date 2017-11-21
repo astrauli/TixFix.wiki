@@ -7,3 +7,5 @@
 ![](https://github.com/Strauaar/TixFix/blob/master/mockups/front-page-bottom.png)
 ## Event details
 ![](https://github.com/Strauaar/TixFix/blob/master/mockups/Event-detail.png)
+## User ticket show page
+![](https://github.com/Strauaar/TixFix/blob/master/mockups/Tickets%20page.png)
