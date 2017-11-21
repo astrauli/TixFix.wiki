@@ -18,8 +18,8 @@
 |    `event_name`     | string   | not null |
 |    `date`     | datetime   | not null |
 |    `details`     | string   | not null, indexed, unique |
-| `venue` | string | not null |
-| `type` | string | not null, indexed, unique |
+| `venue_id` | string | not null |
+| `category_id` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -41,5 +41,32 @@
 |    `buyer_id`     | integer   |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+## `venues`
+| column name | data type | details |
+|-------------|-----------|---------|
+|    `id`     | integer   | not null, primary key |
+|    `name`     | integer   | not null |
+|    `location`     | string   | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+## `categories`
+| column name | data type | details |
+|-------------|-----------|---------|
+|    `id`     | integer   | not null, primary key |
+|    `name`     | integer   |  |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+## `event_categories`
+| column name | data type | details |
+|-------------|-----------|---------|
+|    `id`     | integer   | not null, primary key |
+|    `event_id`     | integer   | not null |
+| `category_id` | integer | not null
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
 
 
