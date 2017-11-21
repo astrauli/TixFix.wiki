@@ -25,8 +25,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `events` can have a category
-* `events` can have a venue 
+* `events` belongs to a category
+* `events` belongs to a venue 
 
 ## `likes` 
 | column name | data type | details |
@@ -48,6 +48,10 @@
 |    `buyer_id`     | integer   |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* `ticket` can belong to a seller(`user`)
+* `ticket` can belong to an `event`
+* `ticket` can belong to a buyer(`user`)
 
 ## `venues`
 | column name | data type | details |
@@ -74,6 +78,8 @@
 | `category_id` | integer | not null
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* `event_categories` joins an `event` and `category`
 
 Indexes are added to all foreign keys in each table.
 
