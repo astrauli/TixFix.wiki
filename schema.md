@@ -11,6 +11,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* `user` can have many tickets 
+
 ## `events`
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -23,6 +25,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* `events` can have a category
+* `events` can have a venue 
+
 ## `likes` 
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -31,6 +36,8 @@
 |    `event_id`     | integer   | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* A `like` can belong to a `user` and `event`
 
 ## `tickets`
 | column name | data type | details |
@@ -68,5 +75,5 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-
+Indexes are added to all foreign keys in each table.
 
