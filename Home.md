@@ -1,5 +1,5 @@
 Welcome to the TixFix wiki!
-+ [Live](https://dashboard.heroku.com/apps/tixfix)
++ [Live](https://tixfix.herokuapp.com/#/)
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
